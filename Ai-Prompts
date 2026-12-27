@@ -1,0 +1,95 @@
+Act as a Senior Software QA Engineer specializing in banking applications.
+
+I am working on a project titled:
+"AI-Assisted Testing of ParaBank Online Banking Application".
+
+Generate 30 detailed manual test cases for the ParaBank application.
+
+Cover these modules:
+1. User Registration
+2. Login
+3. Accounts Overview
+4. Open New Account
+5. Fund Transfer
+6. Bill Payment
+7. Find Transactions
+8. Update Contact Information
+9. Logout
+For each test case include:
+- Test Case ID
+- Module
+- Test Scenario
+- Preconditions
+- Test Steps
+- Test Data
+- Expected Result
+- Testing Type (Positive/Negative/Boundary/UI)
+- Priority (High/Medium/Low)
+Include positive, negative, boundary, validation and usability scenarios.
+
+Important:
+- Do not assume features that are not verified in the application.
+- Avoid duplicate test cases.
+- Use clear, beginner-friendly testing steps.
+- Do not invent actual application behavior.
+Act as an experienced Senior Software Test Engineer.
+
+I am performing manual testing on the ParaBank online banking application.
+
+I have identified some defects during testing. I want you to convert my raw bug observations into professional software defect reports.
+
+For every defect, provide:
+
+1. Bug ID
+2. Bug Title
+3. Module
+4. Test Case ID (if provided)
+5. Preconditions
+6. Steps to Reproduce
+7. Test Data
+8. Expected Result
+9. Actual Result
+10. Severity (Critical/High/Medium/Low)
+11. Priority (P1/P2/P3/P4)
+12. Environment
+13. Suggested Root Cause (mark this as a hypothesis, not a confirmed fact)
+
+Important:
+- Do not invent information.
+- Ask me for missing details.
+- Keep the report clear and professional.
+- Explain why you assigned the severity and priority.
+- Do not assume a defect is confirmed without sufficient evidence.
+
+Wait for my first bug observation.
+Act as a Senior Automation Test Engineer.
+
+I am a beginner in Selenium automation.
+
+Generate a Java Selenium WebDriver script to automate the login functionality of the ParaBank demo application.
+
+Website: https://parabank.parasoft.com/parabank/index.htm
+
+Requirements:
+
+Open Chrome browser.
+
+Navigate to the ParaBank website.
+
+Locate the username field.
+
+Enter a valid username.
+
+Locate the password field.
+
+Enter a valid password.
+
+Click the Log In button.
+
+Verify whether login is successful.
+
+Print the result in the console.
+
+
+
+Use proper Selenium locators and explicit waits.
